@@ -1,5 +1,6 @@
 ## 🗺️ MAPCESSIBLE
 
+
 ## 🔎 Project Overview
 This app is targeted for people with disabilities and elderly people. It is centered in 
 Bridgeport, Chicago where it maps out all physical accessibility locations of the neighborhood. 
@@ -32,4 +33,11 @@ Our app ran as we expected. We had the map as the first thing users see, and the
 the pinpoints of benches, ramps, parking, entrances. Once users clicked on them, they can see reviews
 and its current status. The next page were adding improvements and saved locations pages. 
 
-## In-app Screenshot
+## 📸 In-app Screenshot
+<img width="300" alt="mapcessibleSC" src="https://github.com/user-attachments/assets/9126ceb1-39ea-4661-9167-3eef7bf75263" />
+
+This image shows the map of Bridgeport. It includes icons for benches, ramps, parking, and an elevator. The user has clicked on
+one of the bench icons, and the pop-up gives the choice of saving the location of the bench, submit a recommendation to make changes to 
+that location, see the reviews, and its status. 
+
+## 🎞️ Demonstration
