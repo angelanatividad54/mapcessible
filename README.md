@@ -31,3 +31,5 @@ and debugged all the problems with connecting the whole app.
 Our app ran as we expected. We had the map as the first thing users see, and they can see all 
 the pinpoints of benches, ramps, parking, entrances. Once users clicked on them, they can see reviews
 and its current status. The next page were adding improvements and saved locations pages. 
+
+## In-app Screenshot
