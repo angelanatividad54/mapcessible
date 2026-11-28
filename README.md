@@ -41,3 +41,6 @@ one of the bench icons, and the pop-up gives the choice of saving the location o
 that location, see the reviews, and its status. 
 
 ## 🎞️ Demonstration
+
+[MAPCESSIBLE APP DEMONSTRATION](https://youtube.com/shorts/R1HMr8v5UrU?feature=share)
+
