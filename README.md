@@ -7,6 +7,7 @@ Bridgeport, Chicago where it maps out all physical accessibility locations of th
 This app includes pinpoints for benches, ramps, elevators, and accessible parking. Users will also
 be able to save their accessible location, add/read reviews, and improve that location.  
 
+Technologies used: Swift, SwiftUI, and MapKit
 
 ## 🛠️ Building Process
 This app idea was formed because the group: 1. lived in the same neighborhood 
