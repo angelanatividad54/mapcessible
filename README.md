@@ -1,4 +1,5 @@
 ## 🗺️ MAPCESSIBLE
+<img width="799" height="451" alt="mapcessiblebanner" src="https://github.com/user-attachments/assets/b54da7f1-7c81-41f0-b373-75d2a9edce99" />
 
 
 ## 🔎 Project Overview
