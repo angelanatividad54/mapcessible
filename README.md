@@ -22,8 +22,8 @@ and mapped the specific coordinates of that point. This was a big part of gettin
 
 ## ❌ Challenges
 I ran into a challenge where I hardcoded locations instead of letting them sync from the map. I had
-to find a way so that users who save from the map will show up in the saved locations. I used AI 
-to help me find the specific piece of code that will sync the map to the saved locations. 
+to find a way so that users who save from the map will show up in the saved locations. My group and I researched how
+MapKit will sync with SwiftUI's layout in the Saved Locations page. 
 
 Another hurdle was getting all the pages connecting and working together. My group compiled all the code in one
 and debugged all the problems with connecting the whole app. 
